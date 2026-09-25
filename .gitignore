@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+data/raw/*
+data/processed/*
+data/knowledge_base/index/*
+models/*.pth
+models/*.pt
+models/*.joblib
+models/*.json
+*.log
+.DS_Store

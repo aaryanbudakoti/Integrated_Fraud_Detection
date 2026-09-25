@@ -1,0 +1,29 @@
+{
+  "case_id": "2041",
+  "summary": "Synthetic demonstration case. The case combines a sample document, transaction behaviour, graph relationships and a local investigation knowledge base.",
+  "evidence_status": [
+    "Document path: synthetic demo asset",
+    "Transaction path: synthetic demo transaction",
+    "Graph path: NetworkX-derived sample relationship features",
+    "RAG path: local knowledge base; no regulatory claim is made without retrieved evidence"
+  ],
+  "document": {
+    "image_path": "data/sample_case/document.jpg",
+    "ela_path": "data/sample_case/document_ela.jpg",
+    "probability": null,
+    "evidence": []
+  },
+  "transaction": {
+    "probability": "DEMO",
+    "shap": [
+      ["amount", 0.42],
+      ["shared_neighbours", 0.31],
+      ["transaction_frequency", 0.21]
+    ]
+  },
+  "graph": {
+    "connected_accounts": 6,
+    "shared_neighbours": 3,
+    "community": "demo-community-1"
+  }
+}

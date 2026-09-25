@@ -1,0 +1,12 @@
+DEMO SOURCE — NOT AN OFFICIAL RBI CIRCULAR
+
+This file exists only to verify that the local RAG pipeline works.
+It must not be cited as an RBI source in a research paper.
+
+Investigation principle:
+An analyst should review retrieved regulatory material, document the source,
+and distinguish a model-generated investigation summary from the underlying
+regulatory text.
+
+For a real project, replace this file with legally obtained RBI KYC/AML
+documents and preserve title, date, section and source metadata.

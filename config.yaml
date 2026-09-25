@@ -1,0 +1,23 @@
+app:
+  name: "Integrated Fraud Detection & Investigation System"
+  environment: "demo"
+  max_upload_mb: 10
+
+document:
+  image_size: 224
+  model_path: "models/document_resnet18.pth"
+  classes:
+    - genuine
+    - forged
+
+transaction:
+  model_path: "models/fraud_xgboost.joblib"
+  feature_metadata_path: "models/transaction_features.json"
+
+rag:
+  index_dir: "data/knowledge_base/index"
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  top_k: 5
+
+paths:
+  sample_case: "data/sample_case.json"
