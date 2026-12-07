@@ -1,18 +1,15 @@
 # Integrated Fraud Detection & Investigation System
-
-A resource-aware investigator-facing prototype combining:
 <img width="1600" height="900" alt="ss" src="https://github.com/user-attachments/assets/d7c7fe54-a7a7-4e7c-b037-ba87fffc4e77" />
-<img width="1600" height="900" alt="ss2" src="https://github.com/user-attachments/assets/9996458d-a9fa-4015-887a-f2bea87293fe" />
-<img width="1600" height="900" alt="ss4" src="https://github.com/user-attachments/assets/6e986ddd-9b06-490f-bda2-182e2ec02959" />
-
-
+A resource-aware investigator-facing prototype combining:
 - ELA + ResNet18 for document forgery detection
 - PaySim-compatible transaction fraud scoring with XGBoost
 - NetworkX graph-derived relational features
 - SHAP case-level explanations
 - Sentence Transformers + FAISS RAG for RBI/KYC/AML investigation support
 - Streamlit investigator dashboard
-
+<img width="1600" height="900" alt="ss2" src="https://github.com/user-attachments/assets/9996458d-a9fa-4015-887a-f2bea87293fe" />
+<br>
+<img width="1600" height="900" alt="ss4" src="https://github.com/user-attachments/assets/6e986ddd-9b06-490f-bda2-182e2ec02959" />
 > **Important:** The included bootstrap/demo data is synthetic and is only for software demonstration. It must not be reported as research performance. Replace it with the project datasets and real evaluation splits before making research claims.
 
 ## 1. Create environment
