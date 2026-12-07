@@ -1,6 +1,10 @@
 # Integrated Fraud Detection & Investigation System
 
 A resource-aware investigator-facing prototype combining:
+<img width="1600" height="900" alt="ss" src="https://github.com/user-attachments/assets/d7c7fe54-a7a7-4e7c-b037-ba87fffc4e77" />
+<img width="1600" height="900" alt="ss2" src="https://github.com/user-attachments/assets/9996458d-a9fa-4015-887a-f2bea87293fe" />
+<img width="1600" height="900" alt="ss4" src="https://github.com/user-attachments/assets/6e986ddd-9b06-490f-bda2-182e2ec02959" />
+
 
 - ELA + ResNet18 for document forgery detection
 - PaySim-compatible transaction fraud scoring with XGBoost
